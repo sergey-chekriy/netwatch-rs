@@ -1,7 +1,7 @@
 # netwatch-rs
 
 `netwatch-rs` is a small macOS network connection watcher.
-
+See also C-version with no no external package-manager dependencies - https://github.com/sergey-chekriy/netwatch-c
 It periodically checks active TCP connections, compares the process name and executable path against an allowlist, writes suspicious connections to a log, and can optionally turn Wi-Fi off when something unexpected is detected.
 
 The tool is intentionally simple:
