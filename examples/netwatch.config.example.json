@@ -1,8 +1,7 @@
 {
   "dryRun": true,
   "interface": "Wi-Fi",
-  "logPath": "/Users/serg/.watch/netwatch.log",
-
+ 
   "denyPatterns": [
     "144.172.104.196",
     "165.140.86.183",
