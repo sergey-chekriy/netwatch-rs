@@ -392,7 +392,23 @@ A safer Safari/WebKit example:
 ```json
 "com.apple": "/System/Volumes/Preboot/Cryptexes/App/System/Library/StagedFrameworks/Safari/*"
 ```
+logPath
 
+Path to the log file:
+
+```json
+"logPath": "/Users/your_user_name/.watch/netwatch.log"
+```
+
+Use an absolute path. Do not use ~/.watch/netwatch.log in the JSON config, because ~ is expanded by the shell, not by the tool.
+
+If logPath is omitted in netwatch.config.json, the tool uses:
+
+```text
+$HOME/.watch/netwatch.log
+```
+
+The tool logs suspicious connections and errors. It does not write OK runs to the log.
 ## Safety notes
 
 This tool is intentionally defensive and simple, but it is not a full security product.
